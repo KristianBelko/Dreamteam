@@ -1,5 +1,7 @@
 /**
  * Menu pre aplikáciu na sledovanie kontaktov (spin-off).
+ *
+ * @author Kristián Belko
  */
 public class MenuAplikacie {
     private AplikaciaSledovania aplikacia;
