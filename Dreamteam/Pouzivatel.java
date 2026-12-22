@@ -1,5 +1,7 @@
 /**
  * Používateľ aplikácie na sledovanie kontaktov (spin-off).
+ *
+ * @author Kristián Belko
  */
 public class Pouzivatel {
     private String meno;
