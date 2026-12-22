@@ -2,6 +2,8 @@ import java.util.ArrayList;
 
 /**
  * Spin-off: aplikácia, ktorá upozorní na nakazeného používateľa v okolí.
+ *
+ * @author Kristián Belko
  */
 public class AplikaciaSledovania {
     private static final int VZDIALENOST_UPOZORNENIA = 25;
